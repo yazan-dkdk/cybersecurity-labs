@@ -1,48 +1,36 @@
 # Cybersecurity Labs
 
-A hands-on cybersecurity learning portfolio covering Linux, networking, reconnaissance, network scanning, and Bash scripting. I’m a cybersecurity trainee working through the Easy CyberX Academy Cybersecurity and Penetration Testing Diploma and the TryHackMe Pre Security path. My current focus is reconnaissance and introductory network scanning with Nmap.
+I am a final-year university student and cybersecurity trainee focused on networking, Linux administration, and security fundamentals. I am seeking an internship or entry-level cybersecurity role, with a particular interest in network security within the telecommunications industry.
 
-## Training progress
+## Practical focus
 
-| Platform | Recorded progress |
+- I studied TCP/IP, DNS, and network interfaces. In authorized labs, I practiced interpreting reachability and service responses and used Nmap on TryHackMe.
+- In Linux labs, I created users and groups, checked permissions, inspected processes, and monitored CPU and memory use. I also completed an Apache2 service management exercise.
+- I used SSH for remote access and SCP for file transfer, processed text in the shell, and wrote an interactive Bash arithmetic exercise.
+
+## Training milestones
+
+| Platform | Progress |
 | --- | --- |
-| TryHackMe | 11 rooms completed. Pre Security is in progress. |
+| TryHackMe | 11 rooms completed. Pre Security path in progress. |
 | OverTheWire Bandit | Reached Level 15. |
-| pwn.college | Completed all 3 Hello Hackers challenges in Linux Luminarium. |
-| Easy CyberX Academy | Diploma in progress with five R11 assignments completed and R12 Task 7 submitted. |
-
-My personal practice includes using Kali Linux in VirtualBox, working with Linux files and permissions, connecting with SSH and SCP, and managing users, groups, and processes. My original Bash exercise covers interactive input, arithmetic, and control flow. Coursework includes networking fundamentals, OSINT, and introductory scanning. SecureBank Enterprise Network is an AI-assisted Packet Tracer project intended for a separate repository.
+| pwn.college | Completed all three Hello Hackers challenges in Linux Luminarium. |
+| Easy CyberX Academy | Cybersecurity and Penetration Testing Diploma in progress. |
 
 ## Repository guide
 
-| Category | Training records |
+| Area | Portfolio work |
 | --- | --- |
-| [TryHackMe](tryhackme/README.md) | [Room completions and Pre Security progress](tryhackme/training-record.md) |
-| [OverTheWire Bandit](overthewire-bandit/README.md) | [Level 15 and Linux shell practice](overthewire-bandit/learning-summary.md) |
-| [pwn.college](pwn-college/README.md) | [Linux Luminarium and Hello Hackers](pwn-college/training-record.md) |
-| [Easy CyberX Academy](easy-cyberx-academy/README.md) | [Diploma and assignment status](easy-cyberx-academy/training-record.md) |
-| [Linux](linux/README.md) | [Session 7 administration](linux/session-7-administration.md) and [Kali lab environment](linux/kali-lab-environment.md) |
-| [Networking](networking/README.md) | [Networking fundamentals and project scope](networking/networking-fundamentals.md) |
-| [Reconnaissance](reconnaissance/README.md) | [Passive and active reconnaissance](reconnaissance/introductory-reconnaissance.md) |
-| [Network scanning](network-scanning/README.md) | [Introductory hands-on Nmap training](network-scanning/nmap-training-record.md) |
-| [Bash scripting](bash-scripting/README.md) | [Original script notes and syntax review](bash-scripting/script-notes.md) |
+| [Networking](networking/README.md) | [Networking fundamentals, protocols, and services](networking/networking-fundamentals.md) |
+| [Linux](linux/README.md) | [Linux system administration](linux/linux-system-administration.md) and [Kali lab environment](linux/kali-lab-environment.md) |
+| [Reconnaissance](reconnaissance/README.md) | [Passive and active reconnaissance](reconnaissance/passive-and-active-reconnaissance.md) |
+| [Network scanning](network-scanning/README.md) | [Network scanning with Nmap](network-scanning/network-scanning-with-nmap.md) |
+| [Bash scripting](bash-scripting/README.md) | [Bash scripting fundamentals and original exercise](bash-scripting/bash-scripting-fundamentals.md) |
+| [TryHackMe](tryhackme/README.md) | [Cybersecurity fundamentals and completed rooms](tryhackme/cybersecurity-fundamentals.md) |
+| [OverTheWire](overthewire-bandit/README.md) | [Bandit challenges and Linux shell practice](overthewire-bandit/bandit-challenges.md) |
+| [pwn.college](pwn-college/README.md) | [Hello Hackers in Linux Luminarium](pwn-college/hello-hackers.md) |
+| [Easy CyberX Academy](easy-cyberx-academy/README.md) | [Completed coursework in the ongoing diploma](easy-cyberx-academy/cybersecurity-training.md) |
 
-Use the [lab write-up template](templates/lab-writeup-template.md) to record the scope, steps, and evidence for an exercise.
+## Authorized practice
 
-## Training methodology and evidence
-
-Records state the objective, status, and authorized environment where known. Practical claims are tied to the training inventory or evidence review. Concept explanations draw on course and tool documentation. I supplied the training inventory, and AI helped organize and draft these records.
-
-The original Bandit and Linux Session 7 screenshots are private. Their records use summaries of prior evidence reviews. Before staging files, manually review screenshots, commands, output, and attachments against the claims they support and the platform’s disclosure rules. Remove credentials, private keys, challenge passwords and flags, and sensitive target details from public copies. See the [local file exclusions](.gitignore).
-
-## Ethics and authorization
-
-Practice in platform-provided labs or owned environments, or obtain explicit permission from the system owner. Follow the permitted scope and techniques throughout the exercise. Write explanations in your own words, follow platform rules for challenge disclosure, and obtain permission before sharing proprietary academy materials.
-
-## Ongoing learning objectives
-
-- Continue the TryHackMe Pre Security path and build on the Linux skills practiced in Bandit.
-- Work through pending R12 assignments and the upcoming Apache2 service-management exercise.
-- Add specific Nmap lab observations when sanitized evidence for the scope, commands, and output is available.
-
-Future training areas include setting up a Metasploitable lab and beginning practical training with Metasploit Framework and Hack The Box. Bug bounty study so far covers introductory methodology.
+I work within authorized training environments and follow each platform’s scope and disclosure rules. The write-ups explain what I practiced, how the tools work, and how I interpret the observations.

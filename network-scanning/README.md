@@ -1,5 +1,3 @@
 # Network Scanning
 
-I completed the TryHackMe Nmap room and used Nmap in the authorized lab environment.
-
-The [Nmap training record](nmap-training-record.md) documents the practical milestone and explains network discovery, port states, and service identification at an introductory level.
+My [Nmap exercise](network-scanning-with-nmap.md) documents hands-on use in TryHackMe and explains how to interpret introductory host, port, and service observations.

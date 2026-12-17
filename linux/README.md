@@ -1,8 +1,6 @@
-# Linux and Kali Linux
+# Linux Administration and Lab Environment
 
-I have practiced file management, permissions, remote access, text processing, and basic system administration in Linux. I also completed Linux Fundamentals (Pt1) on [TryHackMe](../tryhackme/training-record.md#completed-rooms).
+I use the Linux command line to work with files, accounts, and running services. I also completed Linux Fundamentals (Pt1) on [TryHackMe](../tryhackme/cybersecurity-fundamentals.md#completed-rooms).
 
-## Training records
-
-- [Session 7 administration](session-7-administration.md) covers local accounts, groups, privilege management, processes, job control, and monitoring.
-- [Kali laboratory environment](kali-lab-environment.md) records VirtualBox, snapshots, APT, and planned exercises.
+- [Linux system administration](linux-system-administration.md) covers permissions, users and groups, process management, and Apache2 service management.
+- [Kali lab environment](kali-lab-environment.md) describes terminal practice, APT, and VirtualBox snapshots.
